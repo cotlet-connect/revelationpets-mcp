@@ -196,7 +196,7 @@ As an API endpoint: Yes. Save the ranking as an endpoint in Cotlet and call it m
 
 #### Can AI find customers who finished a stay and have not been asked for a review in Revelation Pets?
 
-Partly. Revelation Pets can automate pet parent review requests on its own through Settings, Reviews. With Cotlet, your agent lists customers who finished a stay in the last 7 days and were not asked, and drafts a request with your Google review link. Nothing is sent until you say yes.
+Yes. Revelation Pets can automate review requests through Settings, Reviews. With Cotlet, an automation checks daily in the cloud for customers who finished a stay in the last 7 days and were not asked, and sends the request with your Google link. Nothing is sent until you say yes to the rule once. After that it runs on its own.
 
 Ask your agent: "Which customers finished a stay in the last 7 days and have not been asked for a review? Draft the request with my Google review link."
 
